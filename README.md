@@ -4,7 +4,7 @@
 
 **The ultimate group travel companion.** Real-time location sharing, group chats, waypoint planning, and invite management — all in one beautifully crafted Android app. Stop juggling Google Maps, Life360, and Messenger. MyWay does it all.
 
-## 🛠 Language and Framework
+## Language and Framework
 ![Tech Stack](https://skills-icons.vercel.app/api/icons?i=kotlin,firebase,jetpackcompose,gradle)
 
 100% Kotlin + Jetpack Compose (Material3), Google Maps via `maps-compose`, Firebase Auth. No Java, no XML layouts.
