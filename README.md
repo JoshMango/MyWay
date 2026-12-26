@@ -9,7 +9,7 @@
 
 100% Kotlin + Jetpack Compose (Material3), Google Maps via `maps-compose`, Firebase Auth. No Java, no XML layouts.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Android Studio
@@ -42,7 +42,7 @@
    ./gradlew installDebug  # Requires connected device or emulator
    ```
 
-## 📖 Project Structure
+## Project Structure
 
 Everything is Kotlin + Jetpack Compose in one flat package — no Java, no XML layouts. Local data lives in `App.kt` (SharedPreferences); everything social lives in Firebase Firestore.
 
